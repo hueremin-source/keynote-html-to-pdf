@@ -22,7 +22,7 @@ We do the same offline: take the PDF pages, inject PDF link annotations at the J
 ## Quick install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/keynote-html-to-pdf.git
+git clone https://github.com/hueremin-source/keynote-html-to-pdf.git
 cd keynote-html-to-pdf
 ./install.sh
 ```
@@ -98,7 +98,7 @@ MIT — see [LICENSE](LICENSE).
 ### Быстрый старт
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/keynote-html-to-pdf.git
+git clone https://github.com/hueremin-source/keynote-html-to-pdf.git
 cd keynote-html-to-pdf
 ./install.sh
 ```

@@ -22,7 +22,14 @@ chmod +x "$INSTALL_DIR/run.sh" "$INSTALL_DIR/keynote_html_to_pdf.py"
 
 mkdir -p "$SERVICES_DIR"
 rm -rf "$SERVICES_DIR/$WORKFLOW_NAME"
-cp -R "$REPO_DIR/quick-action/$WORKFLOW_NAME" "$SERVICES_DIR/"
+if [[ -d "$REPO_DIR/quick-action/$WORKFLOW_NAME" ]]; then
+    cp -R "$REPO_DIR/quick-action/$WORKFLOW_NAME" "$SERVICES_DIR/"
+elif [[ -f "$REPO_DIR/HTML-to-PDF.workflow.zip" ]]; then
+    unzip -oq "$REPO_DIR/HTML-to-PDF.workflow.zip" -d "$SERVICES_DIR/"
+else
+    echo "Quick Action workflow not found. Expected quick-action/$WORKFLOW_NAME or HTML-to-PDF.workflow.zip" >&2
+    exit 1
+fi
 
 echo ""
 echo "Done."
